@@ -1,0 +1,1235 @@
+{
+  "format": 1,
+  "theme": "newyear",
+  "settings": {
+    "phone": "+382 68 418 544",
+    "instagram": "yummy_tivat",
+    "tagline": "Najbolje palačinke u *Tivtu*",
+    "logo": "logo.png",
+    "glovo": "glovo.png",
+    "calendar": {
+      "auto": false,
+      "baseTheme": "black",
+      "rebuildVideos": false,
+      "events": [
+        {
+          "name": "Nova godina",
+          "theme": "newyear",
+          "type": "date",
+          "start": "12-31",
+          "end": "01-01"
+        },
+        {
+          "name": "Božić",
+          "theme": "bozic",
+          "type": "date",
+          "start": "01-06",
+          "end": "01-08"
+        },
+        {
+          "name": "Uskrs",
+          "theme": "easter",
+          "type": "easter",
+          "before": 0,
+          "after": 0
+        },
+        {
+          "name": "Dan nezavisnosti",
+          "theme": "nezavisnost",
+          "type": "date",
+          "start": "05-21",
+          "end": "05-21"
+        },
+        {
+          "name": "Dan državnosti",
+          "theme": "drzavnost",
+          "type": "date",
+          "start": "07-13",
+          "end": "07-13"
+        },
+        {
+          "name": "Njegošev dan",
+          "theme": "njegos",
+          "type": "date",
+          "start": "11-13",
+          "end": "11-13"
+        }
+      ]
+    },
+    "qr": {
+      "instagram": false,
+      "google": false,
+      "glovo": false,
+      "urls": {
+        "instagram": "https://www.instagram.com/yummy_tivat/",
+        "google": "",
+        "glovo": "",
+        "menu": "https://blackraven2026.github.io/yummy-tv/mobile-qr-menu.html"
+      },
+      "layout": {
+        "corner": "br",
+        "size": 6.4,
+        "opacity": 0.82,
+        "gap": 1.1,
+        "labels": true,
+        "order": [
+          "instagram",
+          "google",
+          "glovo",
+          "menu"
+        ]
+      },
+      "menu": false
+    },
+    "promo": {
+      "enabled": false,
+      "intervalMin": 10,
+      "durationSec": 12,
+      "items": [
+        {
+          "title": "Novo!",
+          "sub": "Pogledajte naš meni",
+          "qr": "instagram",
+          "image": "",
+          "mode": "dish",
+          "dishId": "prrjccn",
+          "showPrice": true,
+          "on": true,
+          "en": {
+            "title": "New!",
+            "sub": "Check out our menu"
+          }
+        },
+        {
+          "mode": "dish",
+          "title": "Današnji specijalitet",
+          "sub": "",
+          "qr": "",
+          "image": "",
+          "dishId": "",
+          "showPrice": true,
+          "scale": 1.25,
+          "durationSec": 0,
+          "on": true,
+          "en": {
+            "title": "Today's special"
+          }
+        },
+        {
+          "mode": "dish",
+          "title": "Današnji specijalitet",
+          "sub": "",
+          "qr": "",
+          "image": "",
+          "dishId": "",
+          "showPrice": true,
+          "scale": 1.25,
+          "durationSec": 0,
+          "on": true,
+          "en": {
+            "title": "Today's special"
+          }
+        }
+      ]
+    },
+    "en": {
+      "tagline": "The best pancakes in *Tivat*"
+    },
+    "lang": {
+      "phone": "both",
+      "first": "auto",
+      "tv": true,
+      "tvVideo": true
+    }
+  },
+  "themes": {
+    "newyear": {
+      "greeting": "Srećna Nova",
+      "year": "2027",
+      "slogan": "Srećni praznici od Yummy ekipe!",
+      "big": true,
+      "showGreet": true,
+      "titles": {
+        "0": {
+          "on": false,
+          "a": "Palačinke &",
+          "b": "Specijaliteti"
+        },
+        "1": {
+          "on": false,
+          "a": "Mini –",
+          "b": "Palačinke i Krofnice"
+        },
+        "2": {
+          "on": false,
+          "a": "Napravi svoju",
+          "b": "palačinku"
+        }
+      }
+    },
+    "easter": {
+      "greeting": "Srećan Vaskrs",
+      "year": "",
+      "slogan": "Srećni praznici od Yummy ekipe!",
+      "big": true,
+      "showGreet": true,
+      "titles": {
+        "1": {
+          "on": false,
+          "a": "Mini –",
+          "b": "Palačinke i Krofnice"
+        },
+        "2": {
+          "on": false,
+          "a": "Napravi svoju",
+          "b": "palačinku"
+        }
+      },
+      "en": {
+        "greeting": "Happy Easter"
+      }
+    },
+    "black": {
+      "greeting": "",
+      "year": "",
+      "slogan": "Najbolje palačinke u Tivtu",
+      "showGreet": true,
+      "big": true
+    },
+    "white": {
+      "greeting": "",
+      "year": "",
+      "slogan": "Najbolje palačinke u Tivtu",
+      "big": true,
+      "showGreet": true,
+      "titles": {
+        "0": {
+          "on": true,
+          "a": "Palačinke &",
+          "b": "Specijaliteti"
+        }
+      }
+    },
+    "nezavisnost": {
+      "greeting": "Dan nezavisnosti",
+      "year": "21. maj",
+      "slogan": "Živjela Crna Gora!",
+      "big": true,
+      "showGreet": true,
+      "titles": {
+        "1": {
+          "on": false,
+          "a": "Mini –",
+          "b": "Palačinke i Krofnice"
+        },
+        "2": {
+          "on": false,
+          "a": "Napravi svoju",
+          "b": "palačinku"
+        }
+      }
+    },
+    "bozic": {
+      "greeting": "Hristos se rodi",
+      "year": "",
+      "slogan": "Srećan Božić!",
+      "big": true,
+      "showGreet": true,
+      "titles": {
+        "0": {
+          "on": false,
+          "a": "Palačinke &",
+          "b": "Specijaliteti"
+        },
+        "1": {
+          "on": false,
+          "a": "Mini –",
+          "b": "Palačinke i Krofnice"
+        },
+        "2": {
+          "on": false,
+          "a": "Napravi svoju",
+          "b": "palačinku"
+        }
+      },
+      "en": {
+        "slogan": "Merry Christmas!"
+      }
+    },
+    "drzavnost": {
+      "greeting": "Dan državnosti",
+      "year": "13. jul",
+      "slogan": "Srećan Dan državnosti!",
+      "big": true,
+      "showGreet": true,
+      "titles": {
+        "0": {
+          "on": false,
+          "a": "Palačinke &",
+          "b": "Specijaliteti"
+        },
+        "1": {
+          "on": false,
+          "a": "Mini –",
+          "b": "Palačinke i Krofnice"
+        }
+      }
+    },
+    "njegos": {
+      "big": true,
+      "showGreet": true,
+      "titles": {
+        "0": {
+          "on": false,
+          "a": "Palačinke &",
+          "b": "Specijaliteti"
+        },
+        "1": {
+          "on": false,
+          "a": "Mini –",
+          "b": "Palačinke i Krofnice"
+        },
+        "2": {
+          "on": false,
+          "a": "Napravi svoju",
+          "b": "palačinku"
+        }
+      }
+    }
+  },
+  "screens": [
+    {
+      "name": "TV 1",
+      "layout": "split",
+      "title": {
+        "a": "Palačinke &",
+        "b": "Specijaliteti",
+        "accentFirst": true,
+        "en": {
+          "a": "Pancakes &",
+          "b": "Specials"
+        }
+      },
+      "sections": [
+        {
+          "area": "left",
+          "style": "big",
+          "columns": 2,
+          "title": "",
+          "note": "",
+          "items": [
+            {
+              "name": "Dubai",
+              "ingr": "Nutela, pistaći, kadaif",
+              "price": "7,10",
+              "weight": "500g",
+              "img": "r_dubai.png",
+              "hidden": false,
+              "id": "67pmvi1",
+              "imgPrint": "r_dubai-print.png",
+              "en": {
+                "name": "Dubai",
+                "ingr": "Nutella, pistachios, kataifi pastry"
+              }
+            },
+            {
+              "name": "Kapri Spagetti",
+              "ingr": "Kinder namaz, plazma, šumsko voće, sladoled vanila",
+              "price": "6,20",
+              "weight": "700g",
+              "img": "r_kapri.png",
+              "id": "btrg4qs",
+              "en": {
+                "name": "Capri Spaghetti",
+                "ingr": "Kinder spread, Plazma biscuits, forest fruits, vanilla ice cream"
+              }
+            },
+            {
+              "name": "Suši",
+              "ingr": "Kinder namaz, banana, nutela, malina",
+              "price": "6,00",
+              "weight": "450g",
+              "img": "r_susi.png",
+              "id": "ys5pl21",
+              "imgPrint": "r_susi-print.png",
+              "en": {
+                "name": "Sushi",
+                "ingr": "Kinder spread, banana, Nutella, raspberry"
+              }
+            },
+            {
+              "name": "Strawberry Ice Spagetti",
+              "ingr": "Bijela čokolada, krem, jagoda, sladoled vanila",
+              "price": "6,40",
+              "weight": "700g",
+              "img": "r_straw.png",
+              "id": "2jhktfn",
+              "en": {
+                "name": "Strawberry Ice Spaghetti",
+                "ingr": "White chocolate, cream spread, strawberry, vanilla ice cream"
+              }
+            },
+            {
+              "name": "Vanila Flex",
+              "ingr": "Mliječna čokolada, puding od vanile, kukuruzne pahuljice, banana",
+              "price": "5,80",
+              "weight": "500g",
+              "img": "r_flex.png",
+              "id": "prrjccn",
+              "imgPrint": "r_flex-print.png",
+              "en": {
+                "name": "Vanilla Flex",
+                "ingr": "Milk chocolate, vanilla pudding, cornflakes, banana"
+              }
+            },
+            {
+              "name": "Banana Spagetti",
+              "ingr": "Mliječna čokolada, bijela čokolada, plazma u mlijeku, banana, Sladoled Vanila",
+              "price": "6,80",
+              "weight": "700g",
+              "img": "r_banana.png",
+              "id": "b760g78",
+              "hidden": false,
+              "en": {
+                "name": "Banana Spaghetti",
+                "ingr": "Milk chocolate, white chocolate, Plazma soaked in milk, banana, vanilla ice cream"
+              }
+            },
+            {
+              "name": "Yummy",
+              "ingr": "Pistaći namaz, kinder krem, vanila puding, plazma",
+              "price": "5,90",
+              "weight": "500g",
+              "img": "r_yummy.png",
+              "id": "02aepqn",
+              "imgPrint": "r_yummy-print.png",
+              "hidden": false,
+              "en": {
+                "name": "Yummy",
+                "ingr": "Pistachio spread, Kinder cream, vanilla pudding, Plazma biscuits"
+              }
+            }
+          ],
+          "id": "ivgfzke"
+        },
+        {
+          "area": "right",
+          "style": "medium",
+          "columns": 2,
+          "title": "",
+          "note": "",
+          "items": [
+            {
+              "name": "Nutella Plazma",
+              "ingr": "",
+              "price": "4,50",
+              "weight": "300g",
+              "img": "c_nutella.png",
+              "id": "ibpnufe",
+              "imgPrint": "c_nutella-print.png",
+              "en": {
+                "name": "Nutella Plazma"
+              }
+            },
+            {
+              "name": "Krem, Banana Plazma",
+              "ingr": "",
+              "price": "5,10",
+              "weight": "350g",
+              "img": "c_banana.png",
+              "id": "75ujyvs",
+              "imgPrint": "c_banana-print.png",
+              "en": {
+                "name": "Cream, Banana & Plazma"
+              }
+            },
+            {
+              "name": "Plazma u mlijeku",
+              "ingr": "Krem i plazma u mlijeku",
+              "price": "4,50",
+              "weight": "350g",
+              "img": "c_plazma.png",
+              "id": "elstx6x",
+              "imgPrint": "c_plazma-print.png",
+              "en": {
+                "name": "Plazma in Milk",
+                "ingr": "Cream spread and Plazma soaked in milk"
+              }
+            },
+            {
+              "name": "Cheesecake",
+              "ingr": "Bijela čokolada, pavlaka, šumsko voće, plazma",
+              "price": "4,90",
+              "weight": "400g",
+              "img": "c_cheese.png",
+              "id": "xowssu2",
+              "imgPrint": "c_cheese-print.png",
+              "en": {
+                "name": "Cheesecake",
+                "ingr": "White chocolate, sour cream, forest fruits, Plazma biscuits"
+              }
+            },
+            {
+              "name": "Bueno",
+              "ingr": "Kinder namaz, plazma u mlijeku",
+              "note": "(jagoda / banana / malina)",
+              "price": "5,40",
+              "weight": "350g",
+              "img": "c_bueno.png",
+              "id": "xey1h41",
+              "imgPrint": "c_bueno-print.png",
+              "en": {
+                "name": "Bueno",
+                "ingr": "Kinder spread, Plazma soaked in milk",
+                "note": "(strawberry / banana / raspberry)"
+              }
+            },
+            {
+              "name": "Vanilla Sky",
+              "ingr": "Krem, puding od vanile, plazma",
+              "price": "4,70",
+              "weight": "350g",
+              "img": "c_vanilla.png",
+              "id": "mdf2izs",
+              "imgPrint": "c_vanilla-print.png",
+              "en": {
+                "name": "Vanilla Sky",
+                "ingr": "Cream spread, vanilla pudding, Plazma biscuits"
+              }
+            },
+            {
+              "name": "Pistać",
+              "ingr": "Pistaći namaz, kokos, pistaći u komadu",
+              "price": "5,50",
+              "weight": "400g",
+              "img": "c_pistac.png",
+              "id": "7ou4juo",
+              "imgPrint": "c_pistac-print.png",
+              "en": {
+                "name": "Pistachio",
+                "ingr": "Pistachio spread, coconut, chopped pistachios"
+              }
+            },
+            {
+              "name": "Raffaello",
+              "ingr": "Bijeli krem, kokos, badem",
+              "price": "5,10",
+              "weight": "400g",
+              "img": "c_raff.png",
+              "id": "hrxvuk3",
+              "imgPrint": "c_raff-print.png",
+              "en": {
+                "name": "Raffaello",
+                "ingr": "White cream, coconut, almond"
+              }
+            },
+            {
+              "name": "Snikers",
+              "ingr": "Krema, karamela, kikiriki",
+              "price": "5,00",
+              "weight": "400g",
+              "img": "c_snikers.png",
+              "id": "r3atxj0",
+              "imgPrint": "c_snikers-print.png",
+              "en": {
+                "name": "Snickers",
+                "ingr": "Cream, caramel, peanuts"
+              }
+            },
+            {
+              "name": "Schwarzwald",
+              "ingr": "Krem, šlag, višnja, plazma",
+              "price": "4,90",
+              "weight": "350g",
+              "img": "c_schwarz.png",
+              "id": "dkda8m0",
+              "imgPrint": "c_schwarz-print.png",
+              "en": {
+                "name": "Black Forest",
+                "ingr": "Cream spread, whipped cream, sour cherry, Plazma biscuits"
+              }
+            }
+          ],
+          "id": "46po0lb"
+        }
+      ]
+    },
+    {
+      "name": "TV 2",
+      "layout": "split-band",
+      "title": {
+        "a": "Mini –",
+        "b": "Palačinke i Krofnice",
+        "accentFirst": false,
+        "en": {
+          "a": "Mini –",
+          "b": "Pancakes & Donuts"
+        }
+      },
+      "sections": [
+        {
+          "area": "left",
+          "style": "tiles",
+          "columns": 3,
+          "title": "Mini holandske palačinke",
+          "note": "15 kom",
+          "items": [
+            {
+              "name": "Nutela Plazma",
+              "price": "5,20",
+              "weight": "500g",
+              "img": "m_nutela.png",
+              "id": "6kb06mb",
+              "en": {
+                "name": "Nutella Plazma"
+              }
+            },
+            {
+              "name": "Oreo",
+              "price": "5,20",
+              "weight": "500g",
+              "img": "m_oreo.png",
+              "id": "uju7d7a",
+              "en": {
+                "name": "Oreo"
+              }
+            },
+            {
+              "name": "Nutela Collor",
+              "price": "5,00",
+              "weight": "500g",
+              "img": "m_collor.png",
+              "id": "j5fb88d",
+              "en": {
+                "name": "Nutella Color"
+              }
+            },
+            {
+              "name": "Jagoda Tart",
+              "ingr": "Kinder namaz, jagoda, plazma",
+              "price": "6,10",
+              "weight": "500g",
+              "img": "m_jagoda.png",
+              "id": "bxzztqa",
+              "en": {
+                "name": "Strawberry Tart",
+                "ingr": "Kinder spread, strawberry, Plazma biscuits"
+              }
+            },
+            {
+              "name": "Pistaći Jagoda",
+              "ingr": "Bijeli krem, pistaći u komadu, jagoda",
+              "price": "6,30",
+              "weight": "500g",
+              "img": "m_pistjag.png",
+              "id": "pn7mx1m",
+              "en": {
+                "name": "Pistachio Strawberry",
+                "ingr": "White cream, chopped pistachios, strawberry"
+              }
+            },
+            {
+              "name": "Banana Plazma",
+              "ingr": "Krem, banana, plazma",
+              "price": "5,70",
+              "weight": "500g",
+              "img": "m_banana.png",
+              "id": "ja1r54l",
+              "en": {
+                "name": "Banana Plazma",
+                "ingr": "Cream spread, banana, Plazma biscuits"
+              }
+            }
+          ],
+          "id": "u6d610x",
+          "en": {
+            "title": "Mini Dutch pancakes",
+            "note": "15 pcs"
+          }
+        },
+        {
+          "area": "right",
+          "style": "tiles-wide",
+          "columns": 3,
+          "title": "Mini američke krofnice",
+          "note": "15 kom / 7 kom",
+          "items": [
+            {
+              "name": "Nutela Plazma",
+              "price": "5,20 / 4,00",
+              "weight": "550g / 350g",
+              "img": "k_nutela.png",
+              "id": "8nn57pm",
+              "imgPrint": "k_nutela-print.png",
+              "en": {
+                "name": "Nutella Plazma"
+              }
+            },
+            {
+              "name": "Dupla Čokolada",
+              "price": "5,20 / 4,00",
+              "weight": "550g / 350g",
+              "img": "k_dupla.png",
+              "id": "tt2uy5h",
+              "imgPrint": "k_dupla-print.png",
+              "en": {
+                "name": "Double Chocolate"
+              }
+            },
+            {
+              "name": "Dubai",
+              "price": "7,00 / 5,80",
+              "weight": "550g / 350g",
+              "img": "k_dubai.png",
+              "id": "4ih77bv",
+              "imgPrint": "k_dubai-print.png",
+              "en": {
+                "name": "Dubai"
+              }
+            },
+            {
+              "name": "Cherry Dream",
+              "ingr": "Bijela čokolada, nadjev višnja, plazma",
+              "price": "6,10 / 4,90",
+              "weight": "550g / 350g",
+              "img": "k_cherry.png",
+              "id": "8l6v5xi",
+              "en": {
+                "name": "Cherry Dream",
+                "ingr": "White chocolate, sour cherry filling, Plazma biscuits"
+              }
+            },
+            {
+              "name": "Kinder Delux",
+              "ingr": "Kinder krem, kinder čokolada, plazma, banana",
+              "price": "6,40 / 5,20",
+              "weight": "550g / 350g",
+              "img": "k_kinder.png",
+              "id": "x3btctb",
+              "imgPrint": "k_kinder-print.png",
+              "en": {
+                "name": "Kinder Deluxe",
+                "ingr": "Kinder cream, Kinder chocolate, Plazma biscuits, banana"
+              }
+            },
+            {
+              "name": "Pistać Malina",
+              "ingr": "Pistaći, maline, plazma u mlijeku",
+              "price": "6,50 / 5,20",
+              "weight": "550g / 350g",
+              "img": "k_pistac.png",
+              "id": "kytuc29",
+              "imgPrint": "k_pistac-print.png",
+              "en": {
+                "name": "Pistachio Raspberry",
+                "ingr": "Pistachios, raspberries, Plazma soaked in milk"
+              }
+            }
+          ],
+          "id": "f2f3ypb",
+          "en": {
+            "title": "Mini American donuts",
+            "note": "15 pcs / 7 pcs"
+          }
+        },
+        {
+          "area": "band",
+          "style": "band",
+          "columns": 4,
+          "title": "Slane Palačinke",
+          "note": "",
+          "items": [
+            {
+              "name": "Klasik",
+              "ingr": "Šunka / kulen / pečenica",
+              "price": "4,70",
+              "weight": "350g",
+              "img": "s_klasik.png",
+              "id": "07jxfkr",
+              "en": {
+                "name": "Classic",
+                "ingr": "Ham / kulen sausage / smoked pork loin"
+              }
+            },
+            {
+              "name": "Pizza",
+              "ingr": "Sir, šunka, origano, šampinjoni, kečap",
+              "price": "5,00",
+              "weight": "400g",
+              "img": "s_pizza.png",
+              "id": "rljbm5y",
+              "en": {
+                "name": "Pizza",
+                "ingr": "Cheese, ham, oregano, mushrooms, ketchup"
+              }
+            },
+            {
+              "name": "Domaćinska",
+              "ingr": "Pršut, sir, kajmak, marinirani šampinjoni",
+              "price": "5,50",
+              "weight": "450g",
+              "img": "s_domac.png",
+              "id": "qp8d21i",
+              "en": {
+                "name": "Homestyle",
+                "ingr": "Prosciutto, cheese, kajmak (clotted cream), marinated mushrooms"
+              }
+            },
+            {
+              "name": "Royal",
+              "ingr": "Šunka, kulen, pečenica, sir, pavlaka",
+              "price": "5,80",
+              "weight": "450g",
+              "img": "s_royal.png",
+              "id": "vjfqx9l",
+              "en": {
+                "name": "Royal",
+                "ingr": "Ham, kulen sausage, smoked pork loin, cheese, sour cream"
+              }
+            }
+          ],
+          "id": "jmss67i",
+          "en": {
+            "title": "Savory pancakes"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TV 3",
+      "layout": "builder",
+      "title": {
+        "a": "Napravi svoju",
+        "b": "palačinku",
+        "accentFirst": true,
+        "en": {
+          "a": "Make your own",
+          "b": "pancake"
+        }
+      },
+      "sections": [
+        {
+          "area": "pills",
+          "style": "pills",
+          "title": "Osnova",
+          "items": [
+            {
+              "name": "Mini američke krofnice 15/7 kom",
+              "price": "3,40 / 2,20",
+              "id": "jfa9scd",
+              "en": {
+                "name": "Mini American donuts 15/7 pcs"
+              }
+            },
+            {
+              "name": "Pancake",
+              "price": "2,70",
+              "id": "dejkvbq",
+              "en": {
+                "name": "Pancake"
+              }
+            },
+            {
+              "name": "Puffy pancakes · 15 kom",
+              "price": "3,40",
+              "id": "hafjy4z",
+              "en": {
+                "name": "Puffy pancakes · 15 pcs"
+              }
+            }
+          ],
+          "id": "k1p1w0g",
+          "en": {
+            "title": "Base"
+          }
+        },
+        {
+          "area": "cards",
+          "style": "cards",
+          "title": "Dodaci",
+          "cards": [
+            {
+              "title": "Namazi",
+              "weight": "90g",
+              "items": [
+                {
+                  "name": "Nutella",
+                  "price": "1,00",
+                  "id": "7datigj",
+                  "en": {
+                    "name": "Nutella"
+                  }
+                },
+                {
+                  "name": "Kinder",
+                  "price": "1,00",
+                  "id": "fvj7xys",
+                  "en": {
+                    "name": "Kinder"
+                  }
+                },
+                {
+                  "name": "Krem",
+                  "price": "0,80",
+                  "id": "du1ps3q",
+                  "en": {
+                    "name": "Cream spread"
+                  }
+                },
+                {
+                  "name": "Euro cream",
+                  "price": "0,90",
+                  "id": "jgrag74",
+                  "en": {
+                    "name": "Euro cream"
+                  }
+                },
+                {
+                  "name": "Pistaći",
+                  "price": "1,20",
+                  "id": "5d5tcs6",
+                  "en": {
+                    "name": "Pistachio spread"
+                  }
+                },
+                {
+                  "name": "Vanilla puding",
+                  "price": "1,00",
+                  "id": "0j8weyk",
+                  "en": {
+                    "name": "Vanilla pudding"
+                  }
+                },
+                {
+                  "name": "Bijela linolada",
+                  "price": "1,00",
+                  "id": "glmxunu",
+                  "en": {
+                    "name": "White Linolada"
+                  }
+                },
+                {
+                  "name": "Nadjev višnja",
+                  "price": "0,90",
+                  "id": "okp4c9e",
+                  "en": {
+                    "name": "Sour cherry filling"
+                  }
+                },
+                {
+                  "name": "Nadjev jagoda",
+                  "price": "0,90",
+                  "id": "iwnqlli",
+                  "en": {
+                    "name": "Strawberry filling"
+                  }
+                }
+              ],
+              "id": "ofcdfn7",
+              "en": {
+                "title": "Spreads"
+              }
+            },
+            {
+              "title": "Voće",
+              "weight": "40g",
+              "items": [
+                {
+                  "name": "Banana",
+                  "price": "0,80",
+                  "id": "nmm1x8u",
+                  "en": {
+                    "name": "Banana"
+                  }
+                },
+                {
+                  "name": "Šumsko voće",
+                  "price": "0,80",
+                  "id": "tqdegyt",
+                  "en": {
+                    "name": "Forest fruits"
+                  }
+                },
+                {
+                  "name": "Višnja",
+                  "price": "0,90",
+                  "id": "o98pc4k",
+                  "en": {
+                    "name": "Sour cherry"
+                  }
+                },
+                {
+                  "name": "Malina",
+                  "price": "1,00",
+                  "id": "7eb24ur",
+                  "en": {
+                    "name": "Raspberry"
+                  }
+                },
+                {
+                  "name": "Jagoda",
+                  "price": "1,00",
+                  "id": "f72o1ue",
+                  "en": {
+                    "name": "Strawberry"
+                  }
+                }
+              ],
+              "id": "05sclzz",
+              "en": {
+                "title": "Fruit"
+              }
+            },
+            {
+              "title": "Keks",
+              "weight": "40g",
+              "items": [
+                {
+                  "name": "Plazma",
+                  "price": "0,80",
+                  "id": "v0e5zc9",
+                  "en": {
+                    "name": "Plazma"
+                  }
+                },
+                {
+                  "name": "Plazma u mlijeku",
+                  "price": "1,00",
+                  "id": "jwb8sm1",
+                  "en": {
+                    "name": "Plazma in milk"
+                  }
+                },
+                {
+                  "name": "Oreo",
+                  "price": "0,80",
+                  "id": "nuucz4f",
+                  "en": {
+                    "name": "Oreo"
+                  }
+                }
+              ],
+              "id": "mhdg5y7",
+              "en": {
+                "title": "Biscuits"
+              }
+            },
+            {
+              "title": "Prelivi",
+              "weight": "30g",
+              "items": [
+                {
+                  "name": "Čokolada",
+                  "price": "0,80",
+                  "id": "kh2bsxp",
+                  "en": {
+                    "name": "Chocolate"
+                  }
+                },
+                {
+                  "name": "Karamela",
+                  "price": "0,80",
+                  "id": "4gqg6ip",
+                  "en": {
+                    "name": "Caramel"
+                  }
+                },
+                {
+                  "name": "Šumsko voće",
+                  "price": "0,80",
+                  "id": "gmr16gl",
+                  "en": {
+                    "name": "Forest fruits"
+                  }
+                },
+                {
+                  "name": "Crna čokolada",
+                  "price": "0,80",
+                  "id": "vtluh3x",
+                  "en": {
+                    "name": "Dark chocolate"
+                  }
+                },
+                {
+                  "name": "Bijela čokolada",
+                  "price": "0,80",
+                  "id": "kbn6hj1",
+                  "en": {
+                    "name": "White chocolate"
+                  }
+                }
+              ],
+              "id": "qdqpott",
+              "en": {
+                "title": "Sauces"
+              }
+            },
+            {
+              "title": "Džemovi",
+              "weight": "90g",
+              "items": [
+                {
+                  "name": "Jagoda",
+                  "price": "0,90",
+                  "id": "qm97lp3",
+                  "en": {
+                    "name": "Strawberry"
+                  }
+                },
+                {
+                  "name": "Šljiva",
+                  "price": "0,90",
+                  "id": "7xwiqzo",
+                  "en": {
+                    "name": "Plum"
+                  }
+                },
+                {
+                  "name": "Kajsija",
+                  "price": "0,90",
+                  "id": "24nur91",
+                  "en": {
+                    "name": "Apricot"
+                  }
+                }
+              ],
+              "id": "u0c8xkn",
+              "en": {
+                "title": "Jams"
+              }
+            },
+            {
+              "title": "Ostalo",
+              "weight": "40g",
+              "wide": true,
+              "items": [
+                {
+                  "name": "Šlag",
+                  "price": "0,70",
+                  "id": "0g56r3i",
+                  "en": {
+                    "name": "Whipped cream"
+                  }
+                },
+                {
+                  "name": "Čoko mrvice",
+                  "price": "0,70",
+                  "id": "p4aq2b8",
+                  "en": {
+                    "name": "Chocolate sprinkles"
+                  }
+                },
+                {
+                  "name": "Šarene mrvice",
+                  "price": "0,70",
+                  "id": "rxepn2m",
+                  "en": {
+                    "name": "Rainbow sprinkles"
+                  }
+                },
+                {
+                  "name": "Točeni sladoled",
+                  "price": "2,00",
+                  "id": "k69upmy",
+                  "en": {
+                    "name": "Soft-serve ice cream"
+                  }
+                },
+                {
+                  "name": "Kadaif",
+                  "price": "1,00",
+                  "id": "yzj3tuv",
+                  "en": {
+                    "name": "Kataifi pastry"
+                  }
+                },
+                {
+                  "name": "Kornflex",
+                  "price": "0,70",
+                  "id": "jylb5xw",
+                  "en": {
+                    "name": "Cornflakes"
+                  }
+                }
+              ],
+              "extra": {
+                "text": "Ice-cream · 100g",
+                "price": "1,20",
+                "en": {
+                  "text": "Ice cream · 100g"
+                }
+              },
+              "id": "5mixyap",
+              "en": {
+                "title": "Other"
+              }
+            },
+            {
+              "title": "Orašasti plodovi",
+              "weight": "40g",
+              "items": [
+                {
+                  "name": "Lješnik",
+                  "price": "0,70",
+                  "id": "deb6mbm",
+                  "en": {
+                    "name": "Hazelnut"
+                  }
+                },
+                {
+                  "name": "Kikiriki",
+                  "price": "0,80",
+                  "id": "zptg1me",
+                  "en": {
+                    "name": "Peanuts"
+                  }
+                },
+                {
+                  "name": "Pistaći",
+                  "price": "1,20",
+                  "id": "xakt4qc",
+                  "en": {
+                    "name": "Pistachios"
+                  }
+                },
+                {
+                  "name": "Kokos",
+                  "price": "0,60",
+                  "id": "zds74t1",
+                  "en": {
+                    "name": "Coconut"
+                  }
+                },
+                {
+                  "name": "Orah",
+                  "price": "0,50",
+                  "id": "rj4mtbw",
+                  "en": {
+                    "name": "Walnut"
+                  }
+                },
+                {
+                  "name": "Badem",
+                  "price": "0,80",
+                  "id": "2i41dhc",
+                  "en": {
+                    "name": "Almond"
+                  }
+                }
+              ],
+              "id": "zoiypwk",
+              "en": {
+                "title": "Nuts"
+              }
+            }
+          ],
+          "id": "xh57uun",
+          "en": {
+            "title": "Add-ons"
+          }
+        }
+      ]
+    }
+  ],
+  "tvTheme": "newyear"
+}
